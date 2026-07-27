@@ -3,19 +3,19 @@
 
 <h3> 👨🏻‍💻 About Me </h3>
 
-- 🔭 &nbsp; I’m currently working on Web Application Development
-- 🤔 &nbsp; Exploring new technologies and developing software solutions and quick hacks.
-- 🎓 &nbsp; Sofware Engineering.
-- 💼 &nbsp; Full stack Web developer.
-- ✍️ &nbsp; Reading book, watching Films and trying out latest technology trends as hobbies/side hustles.
+- 🔭 &nbsp; I’m currently a **Technical Leader**, architecting enterprise e-commerce and omnichannel POS solutions.
+- 🤔 &nbsp; I specialize in scalable backend architecture, complex API integrations, and building high-traffic full-stack platforms.
+- 🎓 &nbsp; Software Engineering graduate from Hanoi University of Science and Technology (HUST).
+- 💼 &nbsp; Full-Stack Engineer with 7+ years of professional experience across the Japanese and Global markets.
+- ✍️ &nbsp; Outside of code, you'll find me exploring photography, traveling to scenic spots around Vietnam, or following football and e-sports.
 
 <h3>🛠 Tech Stack</h3>
 
-- 💻 &nbsp; Php | Laravel | Python | Java | C++ | Go
-- 🌐 &nbsp; HTML | CSS | JavaScript | Bootstrap | Tailwinds | Livewrire
-- 🛢 &nbsp; MySQL | Apache | Nginx | Docker
-- 🔧 &nbsp; Deployer | Git
-- 🖥 &nbsp; Linux | Window | MacOs
+- 💻 &nbsp; **Backend:** PHP | Laravel | EC-CUBE 4 | Node.js | Python | Golang
+- 🌐 &nbsp; **Frontend:** ReactJS | Next.js | TypeScript | Tailwind CSS | Alpine.js | Livewire
+- 🛢 &nbsp; **Database & Search:** MySQL | PostgreSQL | MS SQL Server | Elasticsearch | Redis
+- 🔧 &nbsp; **DevOps & Cloud:** Docker | Git | AWS | Google Cloud | GitHub Actions
+- 🖥 &nbsp; **OS:** Ubuntu | macOS | Windows
 
 <br>
 
