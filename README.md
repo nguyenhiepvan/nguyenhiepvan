@@ -1,4 +1,4 @@
-# Hi, I'm Hiep Nguyen (Robert) 👋
+# Hi, I'm Nguyễn Văn Hiệp (Robert Nguyen) 👋
 
 **Senior Fullstack Engineer · Technical Leader** · Hanoi, Vietnam 🇻🇳
 PHP (Laravel) · Golang · Python (FastAPI) · Node.js · React / Next.js · Vue · React Native
@@ -16,7 +16,7 @@ PHP (Laravel) · Golang · Python (FastAPI) · Node.js · React / Next.js · Vue
 - **7+ years** building scalable, high-traffic web systems end to end, from database schema to UI to production.
 - **Technical Leader** of a team of **10+ engineers**, delivering enterprise systems for **Japanese and global** clients.
 - Moves **monoliths to microservices** and builds **high-concurrency Golang services**.
-- Tunes **PostgreSQL, MySQL and Elasticsearch** for performance; for example, **cut search latency by 40%** on a platform serving **millions of daily users**.
+- Tunes **PostgreSQL, MySQL and Elasticsearch** for performance; for example, cut chemical-equation search from **~300 ms to ~170 ms** on a platform serving **millions of daily users**.
 - Deploys and runs production on **AWS, DigitalOcean and Cloudflare**.
 - Ships **Android apps with React Native** using the same React skills and APIs as the web stack.
 
@@ -29,14 +29,16 @@ PHP (Laravel) · Golang · Python (FastAPI) · Node.js · React / Next.js · Vue
 - *Project details are under NDA.*
 
 ### Fullstack Engineer · [VNP Group](https://vnpgroup.vn/) · *Jan 2020 – Sep 2022*
-- **123docz.net & Cunghocvui:** scaled Vietnam's leading document-sharing platforms (**millions of daily active users**). Built ReactJS interfaces on a PHP backend, optimized heavy queries, and **cut search latency by 40%** with Elasticsearch.
-- **Distributed data-scraping pipelines:** built high-concurrency Golang crawlers (with Python / Scrapy for parsing) that loaded millions of records into PostgreSQL.
+- **[Cunghocvui](https://cunghocvui.com) & 123docz.net:** scaled Vietnam's leading study and document-sharing platforms (**millions of daily active users**), with ReactJS interfaces on a PHP backend.
+  - Built **chemical-equation search**: normalizes formulas typed by students (case, subscripts, order of species) and matches reactions; cut latency from **~300 ms to ~170 ms** with Elasticsearch.
+  - Built the **Q&A forum**, the **payment flow** and the **editorial tools** for the content team.
+- **Content data pipelines:** built high-concurrency Golang crawlers (with Python / Scrapy for parsing) that collected and normalized educational content from many sources into PostgreSQL (millions of records).
 
 ## 🌟 Featured Projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**didaudo**](https://didaudo.hiepn.id.vn) | EV road-trip charging planner for Vietnam. I built the product, frontend, backend and deployment. | React, TypeScript, Vite, MapLibre, FastAPI, OSRM, Docker, Cloudflare |
+| [**didaudo**](https://didaudo.hiepn.id.vn) | EV road-trip charging planner for Vietnam, built solo (product, frontend, backend, infra). Terrain-aware range for 14 VinFast models, stops picked from 6,000+ stations on real road distances, self-hosted OSRM (no Google Maps), 7-service Docker stack behind Cloudflare Tunnel with tag-based CD. | React, TypeScript, Vite, MapLibre, FastAPI, OSRM, Docker, Cloudflare |
 | [**Gaominhhuong**](https://gaominhhuong.com) | B2B/B2C storefront and back office for a rice distributor | Laravel, Livewire, Filament, PostgreSQL, Redis, Docker |
 
 ## 🛠 Tech Stack
